@@ -1,0 +1,108 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #a8a8ce;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding:40px;
+}
+
+h1 {
+    color: #191919;
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+#calculadora {
+    background-color: #4c515d;
+    border-radius: 12px;
+    padding: 20px;
+    width: 320px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    border: 1px solid #020023;
+}
+
+#pantalla {
+    background-color: #d7d7d7;
+    border-radius: 8px;
+    padding:15px;
+    margin-bottom: 15px;
+    text-align: right;
+    border: 1px solid #020023;
+    font-size: 18px;
+    font-family: 'share tech mono', monospace;
+}
+
+#operacion {
+    color: #000000;
+    font-size:14px;
+    min-height: 20px;
+    margin-bottom: 3px;
+}
+
+#resultado {
+    color: #000000;
+    font-size: 24px;
+}
+
+#botones {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  padding: 18px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: Arial, sans-serif;
+}
+
+.btn-numero {
+  background-color: #2c2c44;
+  color: #ffffff;
+  border: 1px solid #000000;
+}
+
+.btn-operador {
+  background-color: #c9c9c9;
+  color: #000000;
+  border: 1px solid #000000;
+}
+
+.btn-igual {
+  background-color: #c9c9c9;
+  color: #000000;
+  border: none;
+}
+
+.btn-limpiar {
+  background-color: #c9c9c9;
+  color: #000000;
+  border: none;
+  grid-column: span 4;
+}
+
+.btn-numero:hover {
+  background-color: #0f3460;
+}
+
+.btn-operador:hover {
+  opacity: 0.85;
+}
+
+.btn-igual:hover {
+  opacity: 0.85;
+}
+
+.btn-limpiar:hover {
+  opacity: 0.85;
+}
